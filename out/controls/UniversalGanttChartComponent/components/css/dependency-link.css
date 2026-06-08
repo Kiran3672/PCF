@@ -1,0 +1,79 @@
+/* ── Link-mode toggle button ─────────────────────────────────────── */
+.Gantt-Button_Link-Mode {
+  margin: 0.5rem 0.5rem 0.5rem 1rem;
+  padding: 0.25rem 0.65rem;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  text-transform: uppercase;
+  border-radius: 2px;
+  font-size: 0.75rem;
+  letter-spacing: 0.03em;
+  transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.Gantt-Button_Link-Mode--active {
+  background-color: #0078d4;
+  color: #ffffff;
+  border: 1px solid #0078d4;
+}
+
+.Gantt-Button_Link-Mode--active:hover {
+  background-color: #106ebe;
+  border-color: #106ebe;
+}
+
+.Gantt-Button_Link-Mode--inactive {
+  background-color: transparent;
+  color: #323130;
+  border: 1px solid #8a8886;
+}
+
+.Gantt-Button_Link-Mode--inactive:hover {
+  background-color: #f3f2f1;
+  border-color: #605e5c;
+}
+
+/* ── Instruction banner shown when link-mode is active ──────────── */
+.Gantt-Link-Mode-Banner {
+  background-color: #fff4ce;
+  border-bottom: 1px solid #f4e28e;
+  padding: 5px 14px;
+  font-size: 0.82em;
+  color: #6f5e00;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* ── Drag handle shown in task-list rows ────────────────────────── */
+.Gantt-Task-List_Link-Handle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  width: 22px;
+  height: 100%;
+  cursor: grab;
+  color: #0078d4;
+  font-size: 0.85rem;
+  padding: 0 3px;
+  opacity: 0.55;
+  transition: opacity 0.12s;
+  flex-shrink: 0;
+}
+
+.Gantt-Task-List_Link-Handle:hover {
+  opacity: 1;
+}
+
+.Gantt-Task-List_Link-Handle:active {
+  cursor: grabbing;
+  opacity: 1;
+}
+
+/* ── Drop-target highlight on a task-list row ───────────────────── */
+.Gantt-Task-List_Row--drop-target {
+  background-color: #deecf9 !important;
+  outline: 2px dashed #0078d4;
+  outline-offset: -2px;
+}
